@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. Ruler Element (High Contrast White) -->
+    <path
+        android:pathData="M84,24 L84,84"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF"/>
+    <!-- Ruler Ticks -->
+    <path
+        android:pathData="M84,24 L76,24 M84,30 L80,30 M84,36 L80,36 M84,42 L80,42 M84,48 L76,48 M84,54 L80,54 M84,60 L80,60 M84,66 L80,66 M84,72 L76,72 M84,78 L80,78 M84,84 L76,84"
+        android:strokeWidth="0.8"
+        android:strokeColor="#FFFFFF"/>
+    <!-- Ruler Numbers (System Monospace Style 0, 1, 2) -->
+    <path
+        android:pathData="M68.5,21.5 h3 v5 h-3 z M70,45.5 v5 M68.5,69.5 h3 v2.5 h-3 v2.5 h3"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+
+    <!-- 2. SURFACE Circle (Centered more) -->
+    <!-- Outer 3D Ring -->
+    <path
+        android:pathData="M44,42m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0"
+        android:strokeWidth="3">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startY="24"
+                android:endY="60"
+                android:type="linear">
+                <item android:offset="0" android:color="#80FFFFFF"/>
+                <item android:offset="1" android:color="#80000000"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Background -->
+    <path
+        android:pathData="M44,42m-16.5,0a16.5,16.5 0,1 1,33 0a16.5,16.5 0,1 1,-33 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="25.5"
+                android:endY="58.5"
+                android:type="linear">
+                <item android:offset="0" android:color="#15FFFFFF"/>
+                <item android:offset="0.5" android:color="#25ADFF2F"/>
+                <item android:offset="1" android:color="#15000000"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Grid Lines (Centered at 44, 42) -->
+    <path
+        android:pathData="M44,25.5 V58.5 M27.5,42 H60.5"
+        android:strokeWidth="0.5"
+        android:strokeColor="#15FFFFFF"/>
+    <path
+        android:pathData="M44,42m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"
+        android:strokeWidth="0.5"
+        android:strokeColor="#10FFFFFF"/>
+    <!-- The Bubble (Surface - Centered at 44, 42) -->
+    <path
+        android:pathData="M44,42m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="42"
+                android:centerY="40"
+                android:gradientRadius="6"
+                android:type="radial">
+                <item android:offset="0" android:color="#FFFFFF"/>
+                <item android:offset="1" android:color="#ADFF2F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. WALL Rectangle (Repositioned Inward) -->
+    <!-- Outer 3D Border (Rounded) -->
+    <path
+        android:pathData="M28,70 H60 A4,4 0 0 1 64,74 V80 A4,4 0 0 1 60,84 H28 A4,4 0 0 1 24,80 V74 A4,4 0 0 1 28,70 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startY="70"
+                android:endY="84"
+                android:type="linear">
+                <item android:offset="0" android:color="#60FFFFFF"/>
+                <item android:offset="1" android:color="#60000000"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Vial Background (Rounded) -->
+    <path
+        android:pathData="M28,71 H60 A3,3 0 0 1 63,74 V80 A3,3 0 0 1 60,83 H28 A3,3 0 0 1 25,80 V74 A3,3 0 0 1 28,71 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="71"
+                android:endY="83"
+                android:type="linear">
+                <item android:offset="0" android:color="#15FFFFFF"/>
+                <item android:offset="0.5" android:color="#25ADFF2F"/>
+                <item android:offset="1" android:color="#15000000"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner Target Vertical Double Lines (Outside bubble range 39-49) -->
+    <path
+        android:pathData="M37.5,71 V83 M38.5,71 V83 M49.5,71 V83 M50.5,71 V83"
+        android:strokeWidth="0.5"
+        android:strokeColor="#20FFFFFF"/>
+    <!-- The Bubble (Wall - Elliptical) -->
+    <path
+        android:pathData="M44,77m-5,0a5,3 0,1 1,10 0a5,3 0,1 1,-10 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="42"
+                android:centerY="75"
+                android:gradientRadius="5"
+                android:type="radial">
+                <item android:offset="0" android:color="#FFFFFF"/>
+                <item android:offset="1" android:color="#ADFF2F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>
